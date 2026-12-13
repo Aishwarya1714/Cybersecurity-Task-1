@@ -1,0 +1,34 @@
+# Nmap 7.993 scan initiated Sat Dec 12 12:13:32 2026 as: nmap -sS -oN C:\\Users\\[USERNAME]\\network_scan.txt 192.168.0.0/24
+Nmap scan report for 192.168.0.1 (192.168.0.1)
+Host is up (0.015s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+22/tcp   open   ssh
+53/tcp   closed domain
+80/tcp   open   http
+443/tcp  open   https
+1900/tcp open   upnp
+MAC Address: [REDACTED] (TP-Link Systems)
+
+Nmap scan report for 192.168.0.174 (192.168.0.174)
+Host is up (0.042s latency).
+All 1000 scanned ports on 192.168.0.174 (192.168.0.174) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: [REDACTED] (D-Link International)
+
+Nmap scan report for 192.168.0.238 (192.168.0.238)
+Host is up (0.026s latency).
+All 1000 scanned ports on 192.168.0.238 (192.168.0.238) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: [REDACTED] (D-Link)
+
+Nmap scan report for 192.168.0.225 (192.168.0.225)
+Host is up (0.000043s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+
+# Nmap done at Sat Dec 12 12:13:49 2026 -- 256 IP addresses (4 hosts up) scanned in 17.53 seconds

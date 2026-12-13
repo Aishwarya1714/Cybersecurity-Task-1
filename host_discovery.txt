@@ -1,0 +1,16 @@
+# Nmap 7.993 scan initiated Sat Dec 12 12:13:11 2026 as: nmap -sn -oN C:\\Users\\[USERNAME]\\host_discovery.txt 192.168.0.0/24
+Nmap scan report for 192.168.0.1 (192.168.0.1)
+Host is up (0.051s latency).
+MAC Address: [REDACTED] (TP-Link Systems)
+Nmap scan report for 192.168.0.143 (192.168.0.143)
+Host is up (0.14s latency).
+MAC Address: [REDACTED] (Unknown)
+Nmap scan report for 192.168.0.174 (192.168.0.174)
+Host is up (0.041s latency).
+MAC Address: [REDACTED] (D-Link International)
+Nmap scan report for 192.168.0.238 (192.168.0.238)
+Host is up (0.040s latency).
+MAC Address: [REDACTED] (D-Link)
+Nmap scan report for 192.168.0.225 (192.168.0.225)
+Host is up.
+# Nmap done at Sat Dec 12 12:13:15 2026 -- 256 IP addresses (5 hosts up) scanned in 4.39 seconds
