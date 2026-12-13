@@ -69,37 +69,44 @@ This exercise demonstrated subnet identification, host discovery, TCP SYN scanni
 
 ### Ethical scope
 For educational use only. Scan only networks and devices for which authorization has been obtained. No exploitation was performed. Redact personal identifiers and MAC addresses before public sharing.
+
 ## Practical Implementation and Evidence
 
 ### 1. Nmap Installation Verification
 Verification of Nmap 7.993 and Npcap installation.
 
-![Nmap Version](screenshots/01_Nmap_Version.png)
+![Nmap Version](01_Nmap_Version.png)
 
 ### 2. Local Network Configuration
 Identification of the local IPv4 address, subnet mask and default gateway.
 
-![Network Configuration](screenshots/02_Network_Configuration.png)
+![Network Configuration](02_Network_Configuration.png)
 
 ### 3. Active Host Discovery
 Identification of four active hosts within the local network during the December 13 scan.
 
-![Host Discovery](screenshots/03_Host_Discovery.png)
+![Host Discovery](03_Host_Discovery.png)
 
 ### 4. Localhost TCP SYN Scan
 Identification of four open TCP ports on the local system.
 
-![Localhost Scan](screenshots/04_Localhost_Scan.png)
+![Localhost Scan](04_Localhost_Scan.png)
 
 ### 5. Local Network TCP SYN Scan
-Identification of nine open, 996 closed and 2995 filtered TCP ports across four active hosts.
+Identification of nine open, 996 closed and 2995 filtered TCP port observations across four active hosts.
 
-![Network Scan](screenshots/05_TCP_SYN_Scan.png)
+![Network Scan](05_TCP_SYN_Scan.png)
 
 ### 6. Service and Version Detection
 Additional service enumeration, including Microsoft Windows RPC and MySQL 8.0.46.
 
-![Service Detection](screenshots/06_Service_Detection.png)
+![Service Detection](06_Service_Detection.png)
+
+## Privacy and Ethical Considerations
+
+All scans were conducted for educational purposes within an authorized local network. Sensitive identifiers, including MAC addresses and personal system information, have been redacted from publicly shared evidence. Technical findings remain unchanged. No exploitation or unauthorized access was performed.
+
+The December 12 text reports are redacted copies of Nmap-generated outputs. The December 13 service detection text report is a transcription of the corresponding screenshot.
 
 ## Scan Reports and Documentation
 
